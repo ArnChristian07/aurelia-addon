@@ -1,0 +1,16 @@
+{
+  "name": "MyAddon",
+  "packs": {
+    "behavior": "src/behavior_pack",
+    "resource": "src/resource_pack"
+  },
+  "device": {
+    "serial": null,
+    "installMode": "import"
+  },
+  "deploy": {
+    "bumpVersion": true,
+    "restartGame": true,
+    "followLogs": true
+  }
+}

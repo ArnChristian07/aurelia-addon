@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia:light"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 24,
+        "fog_end": 120,
+        "fog_color": "#F6D88A",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 24,
+        "fog_end": 120,
+        "fog_color": "#F6D88A",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

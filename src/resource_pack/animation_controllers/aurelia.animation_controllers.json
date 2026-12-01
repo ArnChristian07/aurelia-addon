@@ -1,0 +1,858 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.aurelia.main": {
+      "initial_state": "spawn",
+      "states": {
+        "idle": {
+          "animations": [
+            "idle"
+          ],
+          "transitions": [
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            },
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "walk": {
+          "animations": [
+            "walk"
+          ],
+          "transitions": [
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            },
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "idle_p2": {
+          "animations": [
+            "idle_phase2"
+          ],
+          "transitions": [
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            },
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "enraged": {
+          "animations": [
+            "enrage_pulse"
+          ],
+          "transitions": [
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "spawn": {
+          "animations": [
+            "spawn"
+          ],
+          "transitions": [
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "slash": {
+          "animations": [
+            "attack_slash"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "star_barrage": {
+          "animations": [
+            "attack_star_barrage"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "light_pillar": {
+          "animations": [
+            "attack_light_pillar"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "transition": {
+          "animations": [
+            "phase_transition"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "hand_slam": {
+          "animations": [
+            "attack_hand_slam"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "hand_sweep": {
+          "animations": [
+            "attack_hand_sweep"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "beam": {
+          "animations": [
+            "attack_celestial_beam"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "spiral": {
+          "animations": [
+            "attack_spiral_flames"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "ultimate": {
+          "animations": [
+            "attack_ultimate"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "stagger": {
+          "animations": [
+            "attack_stagger"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "dying": "q.property('aurelia:state') == 'dying'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "dying": {
+          "animations": [
+            "death"
+          ],
+          "transitions": [
+            {
+              "spawn": "q.property('aurelia:state') == 'spawn'"
+            },
+            {
+              "slash": "q.property('aurelia:state') == 'slash'"
+            },
+            {
+              "star_barrage": "q.property('aurelia:state') == 'star_barrage'"
+            },
+            {
+              "light_pillar": "q.property('aurelia:state') == 'light_pillar'"
+            },
+            {
+              "transition": "q.property('aurelia:state') == 'transition'"
+            },
+            {
+              "hand_slam": "q.property('aurelia:state') == 'hand_slam'"
+            },
+            {
+              "hand_sweep": "q.property('aurelia:state') == 'hand_sweep'"
+            },
+            {
+              "beam": "q.property('aurelia:state') == 'beam'"
+            },
+            {
+              "spiral": "q.property('aurelia:state') == 'spiral'"
+            },
+            {
+              "ultimate": "q.property('aurelia:state') == 'ultimate'"
+            },
+            {
+              "stagger": "q.property('aurelia:state') == 'stagger'"
+            },
+            {
+              "idle": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && !(q.ground_speed > 0.4)"
+            },
+            {
+              "walk": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 1 && q.ground_speed > 0.4"
+            },
+            {
+              "idle_p2": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && !q.property('aurelia:enraged')"
+            },
+            {
+              "enraged": "q.property('aurelia:state') == 'idle' && q.property('aurelia:phase') == 2 && q.property('aurelia:enraged')"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    }
+  }
+}

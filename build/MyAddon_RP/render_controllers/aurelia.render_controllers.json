@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.aurelia": {
+      "arrays": {
+        "textures": {
+          "Array.phase_skins": [
+            "Texture.phase1",
+            "Texture.phase2"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.phase_skins[math.clamp(q.property('aurelia:phase') - 1, 0, 1)]"
+      ],
+      "ignore_lighting": true
+    }
+  }
+}

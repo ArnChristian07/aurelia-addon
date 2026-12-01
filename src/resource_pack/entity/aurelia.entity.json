@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aurelia:aurelia",
+      "materials": {
+        "default": "entity_alphablend"
+      },
+      "textures": {
+        "phase1": "textures/entity/aurelia/aurelia_p1",
+        "phase2": "textures/entity/aurelia/aurelia_p2"
+      },
+      "geometry": {
+        "default": "geometry.aurelia"
+      },
+      "animations": {
+        "idle": "animation.aurelia.idle",
+        "walk": "animation.aurelia.walk",
+        "idle_phase2": "animation.aurelia.idle_phase2",
+        "enrage_pulse": "animation.aurelia.enrage_pulse",
+        "spawn": "animation.aurelia.spawn",
+        "attack_slash": "animation.aurelia.attack_slash",
+        "attack_star_barrage": "animation.aurelia.attack_star_barrage",
+        "attack_light_pillar": "animation.aurelia.attack_light_pillar",
+        "phase_transition": "animation.aurelia.phase_transition",
+        "attack_hand_slam": "animation.aurelia.attack_hand_slam",
+        "attack_hand_sweep": "animation.aurelia.attack_hand_sweep",
+        "attack_celestial_beam": "animation.aurelia.attack_celestial_beam",
+        "attack_spiral_flames": "animation.aurelia.attack_spiral_flames",
+        "attack_ultimate": "animation.aurelia.attack_ultimate",
+        "attack_stagger": "animation.aurelia.attack_stagger",
+        "death": "animation.aurelia.death",
+        "controller": "controller.animation.aurelia.main"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.aurelia"],
+      "spawn_egg": {
+        "base_color": "#f3d27a",
+        "overlay_color": "#6b4fd8"
+      },
+      "enable_attachables": false
+    }
+  }
+}

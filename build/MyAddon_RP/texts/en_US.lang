@@ -1,0 +1,5 @@
+pack.name=MyAddon RP
+pack.description=MyAddon resources
+item.myaddon:ruby=Ruby
+entity.aurelia:aurelia.name=Aurelia
+item.spawn_egg.entity.aurelia:aurelia.name=Spawn Aurelia

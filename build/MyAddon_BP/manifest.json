@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "MyAddon BP",
+    "description": "MyAddon behaviors",
+    "uuid": "a68c92c4-6dea-49e1-90d1-24b5581f9f81",
+    "version": [
+      1,
+      0,
+      22
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "3387f920-0578-489e-b14c-d9011c37d25d",
+      "version": [
+        1,
+        0,
+        22
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "2984a398-4cc2-4464-a719-cf41c0077cb6",
+      "version": [
+        1,
+        0,
+        22
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "54861ce0-d609-4180-9042-4254da65bbba",
+      "version": [
+        1,
+        0,
+        22
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.11.0"
+    }
+  ]
+}
